@@ -3,6 +3,7 @@
 This repository contains the analysis scripts and influenza A sequencing data associated with the study:
 
 **Aircraft Wastewater Virome Surveillance from Domestic and International Flights Reveals Viral Diversity Among Travellers: A Proof-of-Concept Study from Gujarat, India**
+<img width="801" height="486" alt="image" src="https://github.com/user-attachments/assets/847cd0da-7325-49bc-bc39-95db72fcca33" />
 
 ## Influenza A Subtype Analysis
 
